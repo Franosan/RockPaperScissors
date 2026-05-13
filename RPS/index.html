@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/03a64a1742.js"
+      crossorigin="anonymous"
+    ></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="heading">
+        ROCK <br />
+        PAPER <br />
+        SCISSORS
+      </h1>
+      <div class="score-track">
+        <p class="score-heading">SCORE</p>
+        <p class="score">0</p>
+      </div>
+    </header>
+    <main class="container">
+      <div class="landing">
+        <img class="triangle-img" src="triangleIMG.svg" alt="" />
+        <button class="icon icon-scissors" data-name="scissors">
+          <i class="fa-solid fa-hand-scissors" data-name="scissors"></i>
+        </button>
+        <button class="icon icon-rock" data-name="rock">
+          <i class="fa-solid fa-hand-back-fist" data-name="rock"></i>
+        </button>
+        <button class="icon icon-paper" data-name="paper">
+          <i class="fa-solid fa-hand" data-name="paper"></i>
+        </button>
+      </div>
+      <div class="picked hidden">
+        <div class="text-align">
+          <p class="margin-bot">YOU PICKED</p>
+          <button class="icon-picked icon-user">
+            <i class="fa-solid fa-hand-scissors icon-user-picked"></i>
+          </button>
+        </div>
+        <div class="picked-box">
+          <p class="result">YOU WIN</p>
+          <button class="retry">PLAY AGAIN</button>
+        </div>
+        <div class="text-align">
+          <p class="margin-bot">HOUSE PICKED</p>
+          <button class="icon-picked icon-house">
+            <i class="fa-solid fa-hand-scissors icon-house-picked"></i>
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
